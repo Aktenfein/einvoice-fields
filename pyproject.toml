@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "einvoice-fields"
+version = "0.1.0"
+description = "Read selected header fields from UBL and CII invoice XML"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+dependencies = []
+
+[project.scripts]
+einvoice-fields = "einvoice_fields.__main__:main"
+
+[project.urls]
+Repository = "https://github.com/Aktenfein/einvoice-fields"
+
+[tool.setuptools]
+packages = ["einvoice_fields"]

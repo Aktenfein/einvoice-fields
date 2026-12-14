@@ -1,0 +1,10 @@
+.godot/
+__pycache__/
+*.py[cod]
+.venv/
+*.log
+.DS_Store
+*.egg-info/
+build/
+dist/
+traces/
