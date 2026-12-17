@@ -39,6 +39,19 @@ writes a diagnostic to standard error and exits with status 2. An optional
 `python -m pip install .` in a virtual environment also installs the
 `einvoice-fields` command. Building uses setuptools.
 
+## Checking a folder of invoices in Excel
+
+Two XML files can have the same supplier, invoice number and gross total
+but different amounts due. In the example above, a €20 prepayment brings
+€119 down to €99. A second file showing €89 due deserves a closer look.
+
+The Python reader here is free under the MIT license. We also offer an
+optional [Aktenfein Excel skill on Agensi](https://www.agensi.io/skills/xrechnung-e-invoice-xml-to-excel-with-duplicate-checks)
+($10 once) for agents with local file access, a terminal and Python 3.10+.
+It groups possible duplicates across UBL and CII files and shows both
+amounts alongside the source filenames. The listing includes a seven-file
+example with German column labels.
+
 ## Python API
 
 ```python
